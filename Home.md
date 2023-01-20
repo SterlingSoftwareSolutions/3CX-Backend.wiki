@@ -1,8 +1,10 @@
 ## Sterling CRM Backend - Documentation
-The Stirling CRM Backend is the REST API for a Customer Relationship Management system built using PHP & Laravel. It is built specifically for the Stirling BPO call center. The frontend of this system can be found here: https://github.com/SterlingSoftwareSolutions/3CX-Frontend
+The Stirling CRM Backend is the REST API for a Customer Relationship Management system built using PHP & Laravel. It is tailor-made for the Stirling BPO call center. The frontend of this system can be found here: https://github.com/SterlingSoftwareSolutions/3CX-Frontend
 
 ## Installation (for development)
-> You must have PHP and Composer installed in your system
+> You must have PHP, MySQL and Composer installed in your system<br>
+XAMPP (Includes PHP & MySQL): https://www.apachefriends.org/<br>
+Composer: https://getcomposer.org/
 1. Clone the 3CX-Backend repository
 ```
 git clone https://github.com/SterlingSoftwareSolutions/3CX-Backend.git
